@@ -1,7 +1,7 @@
 #frontend
 from tkinter import *
 import tkinter.messagebox
-import dbbackend
+from Backend import dbbackend
 class Student:
 
     def __init__(self,root):
